@@ -1,0 +1,9 @@
+
+- default: true
+  id: kubuntu
+  locale_support: locale-only
+  name:
+    en: Ubuntu Server
+  path: kubuntu.tar
+  type: fsimage
+  variant: desktop
